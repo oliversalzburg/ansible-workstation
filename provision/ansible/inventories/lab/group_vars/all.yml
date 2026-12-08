@@ -71,7 +71,7 @@ podman_prowlarr_version: "v3.1.0.5799"
 # renovate: datasource=docker depName=ghcr.io/oliversalzburg/containers/qbittorrent versioning=semver
 podman_qbittorrent_version: "v5.3.1"
 # renovate: datasource=docker depName=docker.io/jesec/flood versioning=semver
-podman_qbittorrent_flood_version: "4.16.4"
+podman_qbittorrent_flood_version: "4.17.0"
 # renovate: datasource=docker depName=docker.io/qmcgaw/gluetun versioning=semver-coerced
 podman_qbittorrent_gluetun_version: "v3.41.3"
 # renovate: datasource=docker depName=ghcr.io/oliversalzburg/containers/radarr versioning=loose
