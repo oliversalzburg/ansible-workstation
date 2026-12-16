@@ -3,13 +3,53 @@ sops:
     age:
         - enc: |
             -----BEGIN AGE ENCRYPTED FILE-----
-            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBGWXZReTdERXFRUmRtOVBh
-            QmRzNnpZeGtkcUNGQ2dUaHhuNUhLUGI3Z0EwCjNJQWhLbnBHZlNybk12TFJteXg1
-            NVZKc0puNnF4ZlVLU0h5dUp3L0ZyRHMKLS0tIC96cDc4dStoSllnVjRWellYd2tj
-            SjFQMHJ4emN1YVQ3a2NSbVFMQlY3R00KVmAwa1JUZXKm93FUtVrJQgODmo39mJP8
-            Mh36AOub4zZmXlQAh2Mu8QkQddLuYYSPRyjVoP1d8nEiniJBhuFLKw==
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBPS2l1MkYrWVpFUis4MVNT
+            YWNYcy9vendmeXgvR01rU3NZRDFzU3h1dkNFCjdvSnVNa0pURUh2Zk5uZEExQlFl
+            dHA4SVduMlh2Vmxic0VGN1ZCdGlPZnMKLS0tIGg4TTlXUFdPK1RBc2tWN2FSYThk
+            SWtUbHhBZkpzY2RvYnpHMVBWV3NiRzgK8tUuiZAUPoP0W4/ImgEbTlQ1XUdv0k0Z
+            f7V8b/F8c1xEUIZWf7OvPo74wTv6MzsrzkOVCA2LVVtDJufj2hA+0A==
             -----END AGE ENCRYPTED FILE-----
           recipient: age1pan98cxr43vkcty4lr2krz0lv9tcfh48dl29vft28jv54txyts7qcxwshn
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IG1sa2VtNzY4eDI1NTE5IG5RMnFMSnZ4
+            MjR3NmUzb1BXMVZwblphKzNFaTlCTElWZGMxVW5GZWx6ZWQxMGp0dVNTMmZPZ3pl
+            UlV5ejd2UE5sQW5Ja2xRdWd6b1Z2akJpSlJXOTVObEdpVUFhbHFwSWJsMWdiZUJJ
+            SW9KNW1zN2wzbUxWOXF1eVo3VnRPbG1ncnJRZVRIeFEzVUZVL2wwUm94LzJ2MmNk
+            QmNFODh0TXZpcnJzY0p3V0NCNVBRd2pxbXZxVnRsWVVZYVJUOHdqYlZkNFk5b3dN
+            ZVVtOTVEL2w5OXd0NzhtcFVxYTJXZ2hJRUhpUUZEMVhWZzVldDR6dEdDM3Q4UGpX
+            WXBkSTFlRDNWU21tVkZ3YkM3WHBqaUF4MmxVN05mMEgwbkgzZTNlTEtDZzFWUUJK
+            cmNVcHlDaHhOcHpxSDlNdXNrc2JZek9hOXdSUzVDTnBhWGN2ZmdZNG5xdlQrSUV1
+            bk95ZC9zdXlSRHlwNFpaakFsUnlzdTBaaU4xMHFDc1VUdWpLOWNTZEJQdlBtRlNI
+            aWt6UXRLelRuNGp1bVBkRW5tb2JpZlhCTU9FR1ArZTNyZHExMjdQY2FHYnNLWkxS
+            OTBDdlRGemppTTdZODJjZ3RwMVJhR1pYN05CVkJTcnNIOWUwQmF3UmxhVGN4QkhH
+            UXdZNEVhNlcxdCtkQndOeHNsUU9JOE9qM21NQkRQc2FaQ0JYOTlBbXErZy9YbFR3
+            Z2lxZ0NyZHNiVGU4cnJIYkhOeTkzeSt2Y0E0R2lXY2lXT0d5bEd5VmYvckZMREtM
+            bjZTdDNpaWNRTW80aEcvdW5JQzNqQnJ2K1E0Q1lubW85YXVHRHp3QjJkSGY3em9C
+            SmtJZGpjQWxTNnZaR1lHbmJoZ1pML1RiZjZIcEhGQjVaMVVzZ2w2SlBjTVpmRWhP
+            ckxIKy9FNzVhU3VqdC9nNmVHZ0lyMTNvL0VUOU5EZkxDWWVzTVExcXVhenR6ZTRX
+            VkwwRFdyUWdmbGxXZXA1WGh3SjZ4b0VpS2FGVjVvRzA3NEkvVTJSYTZqWUtTOExI
+            YWoyV3BlWGJUajJiSUN0UVF4U3hmWkRyMDZIeEh5TWd1NFVWQUdRdjRhR0V2SytG
+            dHoyTTRYVGppLytzTFdkSVd4RCtWT2NNeDY2TDIvVDRIUFRhb1BHaHJlR2VYZWky
+            Y2hVU0ovakg5TEZhNUh6NnlvREcwTW0zMzgycUJzTDVMZnhVdE43bThYY2c2UFRX
+            TDkyd2l6TWRrZGQrVkFwVjBwY2VsbFdoUitpdTNtd2JoUEg4MEluNEpmaXdvL21O
+            SmlOZFBWZ1Q3K3NKNWRxSERNcllteTR6UUVJaGtCbm1yUjdsaFk5cE9JdlFXNWNH
+            NXgzTEQ3OXRGbTJCQWNPVU15U3FUQ1kvZmZXOU1nWlNQZVV2cmtNVE5Ed2xxdGNw
+            aHkwVUZoRm5XWEY4RDQ4K1lSV0lkVmRvZ2VzR25MMWVDck1QcTdpZER5cmhCdEdP
+            ekltTVZ2MFdWd2JvdmtJK2RTdVFYdDZVSGFxQnd5RFlsd0o1V3FiOWpvSGExeUpE
+            Q3JuU1ZNRWllQ3dTNHNJU2ZnSHBUTDRxTHhBRmYvVThsY3l6TWNIS0VKb2l5cEE0
+            WkhOT2hyZnpWUTY5eE8yYVN2b0Q0allEVWpjWGczeTBRRnFjVUFZQld6TTdQWnJs
+            aHh6ZlhYbEFPQ2Z5akYxK1A3aHMvQ0dSaEY5OE00YTkyeGU0UkZMYllRSUxQdjRt
+            S3NXUTIxd0xwbURraVdXTkhlb2hhc2RFemE0UWxmejI4NnV6bVlHdnkvMG1oU0V4
+            dXJhL0o3WnZFcTJzWnRna1I5akp5Z25FVmcwVW5ZekpBSCtaUUdxN3p0WE5GdnJr
+            blJ2VWl4c2F6ZHBLUmxNK0dQNlV3UjdHdTN1TktlUUVtVFdaWU8xN3hiMVVLclhN
+            M2lXRHpEa09WblBZNndFaFdvdm8yZkdEV0c0WmxPbFZWdEp1dlRhTVo1aUdVZwpJ
+            RWMwUC9jUktEVWZXeVkrWEEwZ051MDZOWGtpOWZiMExFSEJEYVJhVFdjCi0tLSB0
+            VzMxcGo1MDdhWklBUkZNT1g0bFp3NU9Qa2F0WFhTeE0yWDZ0S3lqVXJFCqCe9N7o
+            gzrZoKIp7u/4w6bXIfmULkkqDjxgoF8C0ta4ZQRmWNP6zzZBrTj1dUrfR6Ouzn1H
+            t3cfQrll3a7xQKs=
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age1pq1j5p88uy638a0zfe555x7nzj088zj9rg2k3cuy72paddgw2mug464h6r8wzcfdn8nu6pkvxkymlnxn2a494m40s4x2agfje64vaz6uarytv6s5xf57yqh73dw34wvzp4pwzx95hxwsk2enjpljmkrpkvyr4m0qj4qmq0eg6rm4mjgwnjuepml3y9tc7e6fdxpadgncrxx0njxzhldznp47qrclvvt409hsg36yqyul3ydgfu7vtskkhaxwuw88vsag64hp9tcutw9q5kr0musyv7sf27zsf6lsapvf26k0r5m2pdg2q6zl4u2r22e9dykyw6anqn5ckp6e5ct9sfn8e0y8u57sq3jlwqxyfq98adj3hd2vn7wdyaq533nx2wyk2p9m9qckpt509hsqdm7ukaupxfy9gdpfjlp3wnkwkmy3fc9fuq427mrsqpsr3jzf9r20350ntz3q8fj5z4d28rl6d6j2zu8g33tfgrqngugq90f6efdgysjhfsthugnnkufjdyrqyflyprszxnu4vvxpvz4h8p93vnwf2yy6xkxf42ghh3ryc6gx5pdn36ga2t9aj2eqv66hndtrwulazu6z63r54lhwsp0nfp6a2nfxs6mxcej4jgcyfxftdt4c4yun7k07cy8sacvsmhm2a25nzp5rg4s9usekv6vp9ssvclsz2lxex7d9wpy8xzz2u4hw9xlve0tlmyzt6vx4wm45d48z9k8yafzsmpa8yxzlphg5kgyklptu3uulj6x8zvcrmheg2lu886ujdk7c6cegfqukhrpy09z9f8zpqzrp4ywuy9fj7xuyqst9gpmv8x9m5yhtgjjkujzhs5zdnlzzdh888rllg43jc7q9gd0gwa5jcycpj5ecxskz63s82x7kqr5cgvqxqtuevrmdyhs8z73ptgwswtemq9zdynm4smu0yjuw4ejgaxe0ycxzptt05hthd7493p8v5rcn25mnmqylf3hv3yzctxk2ullpk5d2p7zh239pns4y32mh3dhgagn289sq8dge9sq0rl8wctrqcjwa4e459knw2nfxr624wnyuwqs4knyux6v8a7y93mhvx97vvg9u29n2taygh55tq949qm2tnzzeuep39x43veqe9ts6l9anc6elknmy44veh8aktjl92qf9ygvy3wy78dxg3ja3zekxdhgz69u7ts2xr3v98t3ylp6gfcdn5tvl5j94h4c4kdhdjke7u3fl2zk2hyqzm02stnmppwcuufpw7z60tnct7pt42dh2fcx49mw523tjdmhv6ctzl42xv75c37wkfzpqlwpnaxm47ek3xhlmsrhsdysnpryxc9qq9f3zvk7k3vru3yngrrra8qupx785jxpuuelaxyay2muxfrcfluh4wmmsy5c2xy3y7t5xmvz2phzpptwfsar3w6rpag3tj93xm0dyfusrj4gqvnfwyrp3ch2czrfc3qhrv2yrs7x246js0lueya2nrh9n3k0k5dax2tg7d9cecxq4w4a5q75sdnuv8zsvhq4hzm7qlqcgd7w76vnqzsxuj06j0qjwrgyzv9nmdjgnvyfvhfc9epenwuu5qphhzrluczfpjyk5exrd00pxpcuh3japqfkyheryu8hkehuh3x5y7rmu85uvvl3zml7hgut3wmeydg0wzd37p4gyuecdp8hjxgfa2mh4usfe4n6h0uqy5mlz44s57umhjp53cnzs4p0cu3xtgtxghqgl5v3rkdx2sp2ydvsu9ftxz6dyt5tzsvet38rfnp5zs6048p8z3kqqfsrsqhjqns4ke7vhnzkhl4ywtcjf5aztzk5lj9wd0fvcj6hak93spjzl9c4x5jhr0yru2ac5mkxp9v86mshtqmg4h3h8j7n8t7skjf55udhr3049y8a0eh3n3u6384vek9umvpueuzz0q2j4jwk
     lastmodified: "2026-12-16T08:58:53Z"
     mac: ENC[AES256_GCM,data:bzJ/DYQt41tK2o5XouLQeP1zHnZe3Egd+Q7Nq+gpIsuGXFMeZ+usLZ1wSAcDSOZzoRLne20qwUE3I8OkeeYeKOedxm3qHu0rglxL48k9/rX7LqeB2HPfTRg1Wb+7nEthtyoenuJHWoSVB9ZE7E7HiDYU0msWynK71gFGuVB55nE=,iv:CIkoarTPyFecWKmtriXzWS3LZOmKETcfX5uKp8+esxc=,tag:kVfZN4n3guRT3QOR5irGvA==,type:str]
     unencrypted_regex: ^(kind)$
