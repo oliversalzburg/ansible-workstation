@@ -20,4 +20,6 @@
   <PostgresHost>postgres.service.{{ inventory_hostname }}</PostgresHost>
   <PostgresMainDb>{{ podman_lidarr_pg_db }}-main</PostgresMainDb>
   <PostgresLogDb>{{ podman_lidarr_pg_db }}-log</PostgresLogDb>
+  <AllowedHosts></AllowedHosts>
+  <TrustedNetworks>192.168.178.0/24, {{ podman_service_network_subnet }}</TrustedNetworks>
 </Config>
