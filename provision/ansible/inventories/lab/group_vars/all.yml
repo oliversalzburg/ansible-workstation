@@ -16,9 +16,9 @@ directory_downloads: /tmp/.ansible-downloads
 directory_networkd: /etc/systemd/network
 directory_systemd: /etc/systemd/system
 
-version_age: 1.1.1
+version_age: 1.4.0
 version_nodejs: 24
-version_sops: 3.7.3
+version_sops: 3.13.3
 
 # This configuration also reflects the gateway routes.
 dns_delegation:

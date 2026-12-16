@@ -28,7 +28,7 @@
   ansible.builtin.copy:
     src: "{{ directory_downloads }}/age/{{ item }}"
     dest: /usr/local/bin/{{ item }}
-    mode: "0o750"
+    mode: "0o755"
     owner: root
     group: root
     remote_src: true
