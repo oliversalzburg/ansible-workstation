@@ -12,6 +12,7 @@
     uris: https://updates.signal.org/desktop/apt
     suites: [xenial]
     components: [main]
+    architectures: amd64
     signed_by: https://updates.signal.org/desktop/apt/keys.asc
     state: present
     enabled: true

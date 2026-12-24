@@ -16,6 +16,7 @@
     uris: https://packagecloud.io/golift/pkgs/ubuntu
     suites: [focal]
     components: [main]
+    architectures: amd64
     signed_by: https://packagecloud.io/golift/pkgs/gpgkey
     state: present
     enabled: true

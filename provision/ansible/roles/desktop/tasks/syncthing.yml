@@ -12,6 +12,7 @@
     uris: https://apt.syncthing.net/
     suites: [syncthing]
     components: [stable-v2]
+    architectures: amd64
     signed_by: https://syncthing.net/release-key.gpg
     state: present
     enabled: true

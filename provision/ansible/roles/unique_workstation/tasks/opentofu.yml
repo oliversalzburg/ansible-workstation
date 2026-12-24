@@ -14,6 +14,7 @@
     uris: https://packages.opentofu.org/opentofu/tofu/any/
     suites: [any]
     components: [main]
+    architectures: amd64
     signed_by: https://packages.opentofu.org/opentofu/tofu/gpgkey
     state: present
     enabled: true
